@@ -1,0 +1,75 @@
+/* Grundinställningar */
+:root{
+    --accent: #0066cc;
+    --bg: #f7f9fc;
+    --text: #122028;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:var(--text);background:var(--bg)}
+    .container{max-width:1000px;margin:0 auto;padding:1rem}
+    
+    
+    /* Header */
+    .site-header{background:#fff;border-bottom:1px solid rgba(0,0,0,0.05)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+    .logo{font-weight:700;letter-spacing:0.6px}
+    .logo span{color:var(--accent)}
+    
+    
+    .main-nav{display:flex;gap:1rem}
+    .main-nav a{text-decoration:none;color:inherit;padding:0.35rem 0.5rem;border-radius:6px}
+    .main-nav a:hover{background:rgba(0,0,0,0.03)}
+    
+    
+    .nav-toggle{display:none;background:none;border:0;font-size:1.25rem}
+    
+    
+    /* Hero */
+    .hero{padding:4rem 0;background:linear-gradient(180deg, rgba(0,102,204,0.06), transparent 40%)}
+    .hero h1{font-size:2rem;margin:0 0 0.5rem}
+    .lead{margin:0 0 1.25rem;color:#334}
+    .cta{background:var(--accent);color:#fff;border:0;padding:0.75rem 1.1rem;border-radius:10px;font-weight:600;cursor:pointer}
+    .cta:hover{filter:brightness(0.95)}
+    
+    
+    /* Footer */
+    .site-footer{padding:1rem 0;text-align:center;color:#556}
+    
+    
+    /* Responsivt */
+    @media (max-width:700px){
+    .main-nav{position:absolute;top:64px;right:0;background:#fff;border:1px solid rgba(0,0,0,0.06);flex-direction:column;padding:0.5rem;border-radius:6px;display:none}
+    .main-nav.show{display:flex}
+    .nav-toggle{display:block}
+    .hero h1{font-size:1.5rem}
+    }
+    /* Produkt-tabell */
+.products{margin:3rem 0}
+.product-table{width:100%;border-collapse:collapse;margin-top:1rem}
+.product-table th,.product-table td{border:1px solid #ccc;padding:0.75rem;text-align:left}
+.product-table th{background:var(--accent);color:#fff}
+.product-table tr:nth-child(even){background:#f0f4f9}
+/* Light/Dark mode */
+:root{
+    --bg: #f7f9fc;
+    --text: #122028;
+    --accent: #0066cc;
+    }
+    
+    
+    body.dark{
+    --bg: #121212;
+    --text: #f1f1f1;
+    --accent: #4da6ff;
+    background: var(--bg);
+    color: var(--text);
+    }
+    
+    
+    .theme-toggle{
+    margin-left:1rem;
+    background:none;
+    border:0;
+    font-size:1.25rem;
+    cursor:pointer;
+    }
